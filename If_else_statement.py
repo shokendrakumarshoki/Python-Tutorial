@@ -15,7 +15,7 @@ elif marks >= 60:
     grade = "B"
 elif marks >= 40:
     grade = "C"
-elif marks < 40:
+else:
     grade ="Fail"
     
 print ("your grade is: ", grade)
