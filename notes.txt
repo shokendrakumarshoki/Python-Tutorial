@@ -20,3 +20,13 @@ Set/Tuple
 STDIN and STDOUT
 STDIN - Standard Input
 STDOUT - Standard Output
+
+Conditional Operators:
+== - equal to
+!= - not equal to
+> - greater than
+< - less than
+>= - greater than equal to
+<= - less than equal to
+
+
