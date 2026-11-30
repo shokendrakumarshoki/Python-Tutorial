@@ -1,0 +1,22 @@
+this is my python tutorial....
+
+what is python?
+"Python is a high-level, general-purpose programming language. 
+Python runs code line by line through an interpreter 
+rather than requiring a separate compilation step, 
+which makes testing and debugging fast."
+
+Datatype:
+String - sentense, word, character
+Integer - whole number for instance 1,2,3,4
+float - decimal number for example 1.1, 2.2, 2.3 etc.
+Boolean - True or False value
+
+Objects:
+List
+Disctionary
+Set/Tuple
+
+STDIN and STDOUT
+STDIN - Standard Input
+STDOUT - Standard Output
