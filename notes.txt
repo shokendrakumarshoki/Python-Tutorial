@@ -28,5 +28,5 @@ Conditional Operators:
 < - less than
 >= - greater than equal to
 <= - less than equal to
-
+\n - New Line
 
