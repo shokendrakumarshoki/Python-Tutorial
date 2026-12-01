@@ -12,16 +12,16 @@ Integer - whole number for instance 1,2,3,4
 float - decimal number for example 1.1, 2.2, 2.3 etc.
 Boolean - True or False value
 
-Objects:
+1.Objects:
 List
 Disctionary
 Set/Tuple
 
-STDIN and STDOUT
+2.STDIN and STDOUT
 STDIN - Standard Input
 STDOUT - Standard Output
 
-Conditional Operators:
+3.Conditional Operators:
 == - equal to
 != - not equal to
 > - greater than
@@ -30,7 +30,7 @@ Conditional Operators:
 <= - less than equal to
 \n - New Line
 
-Common Python Modules:
+4.Common Python Modules:
 os - operating system
 sys - system
 re - regular expression
@@ -38,3 +38,14 @@ math - mathematical function
 random - random number generator
 datetime - date and time
 json - javascript object notation
+
+5.Different file Modes:
+r - read
+w - write
+a - append
+r+ - read and write
+w+ - write and read
+a+ - append and read
+rb - read binary
+wb - write binary
+ab - append binary
