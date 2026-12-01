@@ -30,3 +30,11 @@ Conditional Operators:
 <= - less than equal to
 \n - New Line
 
+Common Python Modules:
+os - operating system
+sys - system
+re - regular expression
+math - mathematical function
+random - random number generator
+datetime - date and time
+json - javascript object notation
