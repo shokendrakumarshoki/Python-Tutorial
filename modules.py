@@ -12,3 +12,4 @@ print(factorial(6))
 #Import the random module
 import random
 print(random.randint(1, 5))
+
